@@ -1,0 +1,8 @@
+V85 – DOKŁADNE TEKSTY I LINKI METEOR (3 MAILE Z 1 GRUDNIA 2026)
+
+1. Strona główna index.html: słowa „Pokoje Gościnne w Kamyku” w opisie hero linkują do https://meteor-turystyka.pl/zeromskiego-kamyk,kamyk.html zgodnie ze wskazanym przez Meteor fragmentem. Usunięto redundantną oddzielną wzmiankę.
+2. Podstrona Częstochowa: fragment opisu „w Częstochowie (zobacz więcej), ale” — link „zobacz więcej” kieruje do https://meteor-turystyka.pl/noclegi,czestochowa,0.html zamiast na wizytówkę obiektu. Usunięto redundantne powtórzenie tekstu.
+3. Podstrona Kłobuck: pod akapitem „Przyjazd samochodem lub busem” dopisano dokładne zdanie „Portal meteor-turystyka.pl przyznał nam certyfikat Gwarancja Satysfakcji.” z linkiem do https://meteor-turystyka.pl.
+4. Pozostałe pliki i zatwierdzone treści z V84 zachowane (w tym ceny, zdjęcia, zasady rachunków, ustawienia HTTPS).
+
+INSTRUKCJA: To kompletna paczka. Przed aktualizacją zrób kopię katalogu /noclegikamyk.pl/ w cPanelu. Jeśli na serwerze zmieniano .htaccess po wdrożeniu, zachowaj jego obecne reguły przekierowania HTTPS. Wgraj zawartość folderu do głównego katalogu domeny. Odśwież stronę Ctrl+F5.

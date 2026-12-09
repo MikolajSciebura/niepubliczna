@@ -1,0 +1,17 @@
+POKOJE GOŚCINNE W KAMYKU — PACZKA DO HOSTINGU — V83
+Domena docelowa: https://noclegikamyk.pl/
+
+WGRYWANIE:
+1. Rozpakuj ZIP.
+2. Wgraj ZAWARTOŚĆ folderu POKOJE_GOSCINNE_V83_NOCLEGIKAMYK_PL_GOTOWE (pliki index.html, .htaccess itd., katalog assets/) bezpośrednio do katalogu witryny domeny, np. public_html. NIE wgrywaj dodatkowego folderu nadrzędnego do public_html.
+3. W panelu hostingu ustaw certyfikat TLS/SSL dla noclegikamyk.pl i www.noclegikamyk.pl (jeśli www jest aktywne). Strona ma działać pod https://noclegikamyk.pl/ .
+4. Ustaw przekierowanie 301 z www i HTTP na https://noclegikamyk.pl/ w panelu hostingu. Nie zakładaj, że samo wgranie strony konfiguruje HTTPS/DNS.
+5. Zweryfikuj w przeglądarce: strona główna, podstrony, galeria, menu na telefonie, formularz WhatsApp, telefon i e-mail, wszystkie zdjęcia.
+6. Zweryfikuj dostępność https://noclegikamyk.pl/robots.txt oraz https://noclegikamyk.pl/sitemap.xml i dodaj sitemapę w Google Search Console.
+7. Dodaj https://noclegikamyk.pl/ jako witrynę w Profilu Firmy w Google, wyłącz/noindexuj dawne wersje testowe.
+8. Treści zatwierdzone: 7 pokoi, 19 miejsc; 100 / 180 / 270 / 300 zł za dobę; dla firm i grup >7 dób stawki indywidualne od 50 zł/os.; wystawiamy RACHUNKI, nie deklarujemy faktur.
+
+DODATKOWE INFORMACJE:
+- Strona jest statyczna. Formularz generuje wiadomość WhatsApp; nie zapisuje rezerwacji na serwerze.
+- Plik .htaccess przeznaczony jest dla Apache/LiteSpeed. Na innym serwerze przekierowania i nagłówki trzeba ustawić w panelu lub konfiguracji serwera.
+- Po wgraniu należy wykonać test realnego działania na domenie. Test plików lokalnych nie potwierdza DNS, SSL ani ustawień serwera.

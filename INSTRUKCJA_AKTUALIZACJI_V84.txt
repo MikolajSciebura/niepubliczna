@@ -1,0 +1,11 @@
+V84 — aktualizacja strony na działającym hostingu noclegikamyk.pl
+
+1. Zrób kopię zapasową działającej strony i bazy nie trzeba (witryna jest statyczna).
+2. W cPanel → Menedżer plików przejdź do katalogu /noclegikamyk.pl/.
+3. Wgraj ZAWARTOŚĆ folderu V84 (nie dodatkowy folder), zachowując istniejący układ katalogów.
+4. Zapisz kopię istniejącego .htaccess przed jego podmianą. Plik V84 zawiera wymuszenie HTTPS, redirect ze starej literówki i ustawienia cache. Jeśli istnieją na hostingu dodatkowe reguły, scal je zamiast nadpisywać w ciemno.
+5. Otwórz https://noclegikamyk.pl/ i sprawdź galerię (nowe cztery zdjęcia), pocztę kontakt@noclegikamyk.pl, linki Meteor, podstrony, formularz WhatsApp.
+6. Jeśli nadal widzisz starą treść, wyczyść cache przeglądarki (Ctrl+F5).
+7. Ponownie zgłaszanie mapy witryny nie jest potrzebne, bo adresy pięciu indeksowanych stron nie zmieniły się.
+
+UWAGA: Przed publikacją zapoznaj się z ZMIANY_V84.txt. Nie zmieniaj cennika ani rezerwacji bez potwierdzenia pani Ewy.

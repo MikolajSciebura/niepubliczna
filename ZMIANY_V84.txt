@@ -1,0 +1,18 @@
+V84 — aktualizacja z korespondencji pani Ewy (7 grudnia 2026)
+
+ZMIANY
+1. Dodano cztery nowe zdjęcia (2 ujęcia pokoju nr 1, łazienka pokoju nr 2, pokój nr 3 na piętrze z klimatyzacją), zoptymalizowane WebP i miniatury.
+2. Karty główne: nowa odrębna korzyść dla firm, Kłobucka, Częstochowy i pielgrzymów. Karty rowerzystów i wędkarzy skrócono i zróżnicowano.
+3. Podstrony lokalne: osobne treści pod Kłobuck, Częstochowę, Jasną Górę; unikalne title i description; powtórzenie całego cennika usunięto z sekcji treści.
+4. Zmieniono link kontaktowy strony z prywatnego Gmaila na kontakt@noclegikamyk.pl.
+5. Wymeldowanie: zachowano godzinę 11:00, ale usunięto kategoryczne polecenie opuszczenia pokoju; możliwość uzgodnienia innej godziny.
+6. Gastronomia w okolicy: ostrożna informacja bez obietnicy konkretnego dowozu.
+7. Dodano link do zweryfikowanego ogłoszenia na Meteor Turystyka w stronie głównej i stronie Częstochowy.
+8. Bez zmian: 7 pokoi, 19 miejsc, ceny, zasady dotyczące rachunków.
+
+UWAGI
+- W korespondencji z Meteorem brakuje rysunku oznaczającego „niebieską ramkę” oraz pełnego kontekstu linkowania; zastosowano czytelne odnośniki kontekstowe w bliskich sekcjach, nie rekonstruowano brakującej grafiki.
+- Nie dodano „bez VAT” ani słowa „faktury” do strony; brak potwierdzenia zasad podatkowych.
+- Nie dodano fikcyjnych opinii; w razie potrzeby właścicielka może przekazać autoryzowane cytaty.
+- Współrzędne / dojazdy są orientacyjne; warto zweryfikować trasy w nawigacji przed wyjazdem.
+- Wersja do WGRANIA na aktywną witrynę; zachowaj kopię wcześniejszej wersji.

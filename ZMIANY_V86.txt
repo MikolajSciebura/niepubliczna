@@ -1,0 +1,11 @@
+V86 — 9.12.2026
+• Baner analityki: Akceptuj / Odrzuć / Ustawienia na pięciu stronach
+• GA4 G-499ZNBDBCK uruchamiany tylko po zgodzie (Basic Consent Mode v2)
+• Zdarzenia: click_phone, click_whatsapp, click_email, bez przypisywania im statusu rezerwacji
+• Polityka prywatności i cookies z danymi firmy i linkiem do zmiany zgody
+• Możliwość wycofania zgody — natychmiastowe wyłączenie po odświeżeniu
+• Nie zmieniono cen, SEO, galerii, tekstów grup, linków Meteor ani plików hostingu
+
+Uwaga: aktywne pobieranie Google Fonts ma własne konsekwencje prywatności, ujęte w polityce. Dla maksymalnej niezależności od serwerów zewnętrznych można w przyszłości rozważyć czcionki lokalne.
+
+UWAGA: POLITYKA to projekt do zaakceptowania przez właścicielkę; potwierdzić faktyczne okresy retencji i konfigurację dostawców.
